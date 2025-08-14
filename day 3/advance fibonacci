@@ -1,0 +1,17 @@
+#advanced fibonacci
+def r(num,d):
+  
+  
+  if num<=1:
+    return num
+  elif num in d:
+    return d[num]
+  else :
+    ret= r(num-1,d)+r(num-2,d)
+    if num not in d:
+       d[num]=ret
+    return ret
+  
+d={}
+for i in range(100):
+ print(r(i,d))
